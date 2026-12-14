@@ -1,6 +1,6 @@
 <div align="left">
 
-<img src="assets/banner.svg" alt="Mel Barbosa Mello, desenvolvedora full-stack" width="560" />
+<img src="assets/banner.svg" alt="Mel Barbosa Mello, desenvolvedora full-stack" width="100%" />
 
 <br />
 
