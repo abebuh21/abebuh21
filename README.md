@@ -11,15 +11,11 @@
 
 </div>
 
-<br />
-
 ## Sobre mim
 
 Desenvolvedora **full-stack**, graduanda em **Engenharia de Software** pela Universidade Federal do Ceará (UFC, campus Quixadá) e técnica em Informática.
 
 Construo aplicações completas, do design da interface ao back-end, com ênfase em **UX Design** e **Desenvolvimento Mobile**. Tenho experiência prática em projetos full-stack e mobile, aplicando boas práticas de engenharia, qualidade de software e design centrado no usuário.
-
-<br />
 
 ## Stack
 
@@ -31,8 +27,6 @@ Construo aplicações completas, do design da interface ao back-end, com ênfase
 | **Mobile** | <img src="https://img.shields.io/badge/Flutter-1e1b2e?style=flat-square&logo=flutter&logoColor=c4b5fd&labelColor=1e1b2e&color=1e1b2e" alt="Flutter" /> <img src="https://img.shields.io/badge/Dart-1e1b2e?style=flat-square&logo=dart&logoColor=c4b5fd&labelColor=1e1b2e&color=1e1b2e" alt="Dart" /> <img src="https://img.shields.io/badge/Android_Studio-1e1b2e?style=flat-square&logo=androidstudio&logoColor=c4b5fd&labelColor=1e1b2e&color=1e1b2e" alt="Android Studio" /> |
 | **Dados e infra** | <img src="https://img.shields.io/badge/PostgreSQL-1e1b2e?style=flat-square&logo=postgresql&logoColor=c4b5fd&labelColor=1e1b2e&color=1e1b2e" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Docker-1e1b2e?style=flat-square&logo=docker&logoColor=c4b5fd&labelColor=1e1b2e&color=1e1b2e" alt="Docker" /> <img src="https://img.shields.io/badge/Git-1e1b2e?style=flat-square&logo=git&logoColor=c4b5fd&labelColor=1e1b2e&color=1e1b2e" alt="Git" /> |
 
-<br />
-
 ## GitHub em números
 
 <div align="center">
@@ -43,8 +37,6 @@ Construo aplicações completas, do design da interface ao back-end, com ênfase
 <img src="https://streak-stats.demolab.com?user=abebuh21&background=0d1117&border=2d2a4a&ring=8b5cf6&fire=a78bfa&currStreakNum=f5f3ff&sideNums=f5f3ff&currStreakLabel=c4b5fd&sideLabels=a78bfa&dates=8b949e&hide_border=false" alt="Sequência de contribuições" />
 
 </div>
-
-<br />
 
 ## Atividade
 
