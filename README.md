@@ -27,7 +27,7 @@ Construo aplicações completas, do design da interface ao back-end, com ênfase
 | **Mobile** | <img src="https://img.shields.io/badge/Flutter-1e1b2e?style=flat-square&logo=flutter&logoColor=c4b5fd&labelColor=1e1b2e&color=1e1b2e" alt="Flutter" /> <img src="https://img.shields.io/badge/Dart-1e1b2e?style=flat-square&logo=dart&logoColor=c4b5fd&labelColor=1e1b2e&color=1e1b2e" alt="Dart" /> <img src="https://img.shields.io/badge/Android_Studio-1e1b2e?style=flat-square&logo=androidstudio&logoColor=c4b5fd&labelColor=1e1b2e&color=1e1b2e" alt="Android Studio" /> |
 | **Dados e infra** | <img src="https://img.shields.io/badge/PostgreSQL-1e1b2e?style=flat-square&logo=postgresql&logoColor=c4b5fd&labelColor=1e1b2e&color=1e1b2e" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Docker-1e1b2e?style=flat-square&logo=docker&logoColor=c4b5fd&labelColor=1e1b2e&color=1e1b2e" alt="Docker" /> <img src="https://img.shields.io/badge/Git-1e1b2e?style=flat-square&logo=git&logoColor=c4b5fd&labelColor=1e1b2e&color=1e1b2e" alt="Git" /> |
 
-## GitHub em números
+## Estatísticas
 
 <div align="center">
 
