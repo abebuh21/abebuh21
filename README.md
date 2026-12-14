@@ -2,6 +2,8 @@
 
 <img src="assets/banner.svg" alt="Mel Barbosa Mello, desenvolvedora full-stack" width="560" />
 
+<br />
+
 <a href="https://www.linkedin.com/in/mel-barbosa-mello-3a726a348/"><img src="https://img.shields.io/badge/LinkedIn-7c3aed?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://www.instagram.com/meltamboril.jpeg/"><img src="https://img.shields.io/badge/Instagram-7c3aed?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <a href="mailto:meltamboril@gmail.com"><img src="https://img.shields.io/badge/E--mail-7c3aed?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
