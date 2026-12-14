@@ -31,7 +31,7 @@ Construo aplicações completas, do design da interface ao back-end, com ênfase
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=abebuh21&show_icons=true&hide_border=false&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&icon_color=8b5cf6&border_color=2d2a4a&hide_title=true&include_all_commits=true" alt="Estatísticas do GitHub" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=abebuh21&show_icons=true&hide_border=false&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&icon_color=8b5cf6&border_color=2d2a4a&hide_title=true" alt="Estatísticas do GitHub" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abebuh21&layout=compact&hide_border=false&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&border_color=2d2a4a&langs_count=6" alt="Linguagens mais usadas" />
 
 <img src="https://streak-stats.demolab.com?user=abebuh21&background=0d1117&border=2d2a4a&ring=8b5cf6&fire=a78bfa&currStreakNum=f5f3ff&sideNums=f5f3ff&currStreakLabel=c4b5fd&sideLabels=a78bfa&dates=8b949e&hide_border=false" alt="Sequência de contribuições" />
