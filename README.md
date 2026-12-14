@@ -1,73 +1,52 @@
-<div data-importer="socials" align="center">
-  <a href="https://www.linkedin.com/in/mel-barbosa-mello-3a726a348/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.instagram.com/meltamboril.jpeg/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  />
-  </a>
-  <a href="mailto:meltamboril@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
-  </a>
+<div align="left">
+
+<img src="assets/banner.svg" alt="Mel Barbosa Mello, desenvolvedora full-stack" width="100%" />
+
+<a href="https://www.linkedin.com/in/mel-barbosa-mello-3a726a348/"><img src="https://img.shields.io/badge/LinkedIn-7c3aed?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/meltamboril.jpeg/"><img src="https://img.shields.io/badge/Instagram-7c3aed?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="mailto:meltamboril@gmail.com"><img src="https://img.shields.io/badge/E--mail-7c3aed?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
+
 </div>
 
-###
+<br />
 
-<h1 data-importer="text" align="center">Mel Barbosa Mello</h1>
+## Sobre mim
 
-###
+Desenvolvedora **full-stack**, graduanda em **Engenharia de Software** pela Universidade Federal do Ceará (UFC, campus Quixadá) e técnica em Informática.
 
-<br clear="both">
+Construo aplicações completas, do design da interface ao back-end, com ênfase em **UX Design** e **Desenvolvimento Mobile**. Tenho experiência prática em projetos full-stack e mobile, aplicando boas práticas de engenharia, qualidade de software e design centrado no usuário.
 
-<h3 data-importer="text" align="left">👩‍💻 Sobre mim</h3>
+<br />
 
-###
+## Stack
 
-<p data-importer="text" align="left">Olá! Sou graduanda em <strong>Engenharia de Software</strong> pela Universidade Federal do Ceará (UFC - Campus Quixadá) e técnica em Informática.<br>Meu foco profissional está na interseção entre <strong>UX Design</strong> e <strong>Desenvolvimento Mobile</strong>, buscando criar interfaces intuitivas aliadas a aplicações eficientes e bem estruturadas. Tenho experiência prática no desenvolvimento de projetos full-stack e mobile, aplicando boas práticas de engenharia, qualidade de software e design centrado no usuário.</p>
+| Área | Tecnologias |
+| :-- | :-- |
+| **Design** | <img src="https://img.shields.io/badge/Figma-1e1b2e?style=flat-square&logo=figma&logoColor=c4b5fd&labelColor=1e1b2e&color=1e1b2e" alt="Figma" /> |
+| **Front-end** | <img src="https://img.shields.io/badge/HTML5-1e1b2e?style=flat-square&logo=html5&logoColor=c4b5fd&labelColor=1e1b2e&color=1e1b2e" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1e1b2e?style=flat-square&logo=css3&logoColor=c4b5fd&labelColor=1e1b2e&color=1e1b2e" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-1e1b2e?style=flat-square&logo=javascript&logoColor=c4b5fd&labelColor=1e1b2e&color=1e1b2e" alt="JavaScript" /> <img src="https://img.shields.io/badge/TypeScript-1e1b2e?style=flat-square&logo=typescript&logoColor=c4b5fd&labelColor=1e1b2e&color=1e1b2e" alt="TypeScript" /> <img src="https://img.shields.io/badge/React-1e1b2e?style=flat-square&logo=react&logoColor=c4b5fd&labelColor=1e1b2e&color=1e1b2e" alt="React" /> <img src="https://img.shields.io/badge/AngularJS-1e1b2e?style=flat-square&logo=angular&logoColor=c4b5fd&labelColor=1e1b2e&color=1e1b2e" alt="AngularJS" /> |
+| **Back-end** | <img src="https://img.shields.io/badge/Java-1e1b2e?style=flat-square&logo=openjdk&logoColor=c4b5fd&labelColor=1e1b2e&color=1e1b2e" alt="Java" /> <img src="https://img.shields.io/badge/Spring-1e1b2e?style=flat-square&logo=spring&logoColor=c4b5fd&labelColor=1e1b2e&color=1e1b2e" alt="Spring" /> <img src="https://img.shields.io/badge/Node.js-1e1b2e?style=flat-square&logo=nodedotjs&logoColor=c4b5fd&labelColor=1e1b2e&color=1e1b2e" alt="Node.js" /> <img src="https://img.shields.io/badge/Python-1e1b2e?style=flat-square&logo=python&logoColor=c4b5fd&labelColor=1e1b2e&color=1e1b2e" alt="Python" /> |
+| **Mobile** | <img src="https://img.shields.io/badge/Flutter-1e1b2e?style=flat-square&logo=flutter&logoColor=c4b5fd&labelColor=1e1b2e&color=1e1b2e" alt="Flutter" /> <img src="https://img.shields.io/badge/Dart-1e1b2e?style=flat-square&logo=dart&logoColor=c4b5fd&labelColor=1e1b2e&color=1e1b2e" alt="Dart" /> <img src="https://img.shields.io/badge/Android_Studio-1e1b2e?style=flat-square&logo=androidstudio&logoColor=c4b5fd&labelColor=1e1b2e&color=1e1b2e" alt="Android Studio" /> |
+| **Dados e infra** | <img src="https://img.shields.io/badge/PostgreSQL-1e1b2e?style=flat-square&logo=postgresql&logoColor=c4b5fd&labelColor=1e1b2e&color=1e1b2e" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Docker-1e1b2e?style=flat-square&logo=docker&logoColor=c4b5fd&labelColor=1e1b2e&color=1e1b2e" alt="Docker" /> <img src="https://img.shields.io/badge/Git-1e1b2e?style=flat-square&logo=git&logoColor=c4b5fd&labelColor=1e1b2e&color=1e1b2e" alt="Git" /> |
 
-###
+<br />
 
-<br clear="both">
+## GitHub em números
 
-<h3 data-importer="text" align="left">🛠️ Ferramentas e Tecnologias</h3>
+<div align="center">
 
-###
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=abebuh21&show_icons=true&hide_border=false&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&icon_color=8b5cf6&border_color=2d2a4a&hide_title=true&include_all_commits=true" alt="Estatísticas do GitHub" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abebuh21&layout=compact&hide_border=false&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&border_color=2d2a4a&langs_count=6" alt="Linguagens mais usadas" />
 
-<div data-importer="techs" align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" alt="spring logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain-wordmark.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="40" alt="angularjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="40" alt="androidstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="40" alt="dart logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" alt="flutter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
+<img src="https://streak-stats.demolab.com?user=abebuh21&background=0d1117&border=2d2a4a&ring=8b5cf6&fire=a78bfa&currStreakNum=f5f3ff&sideNums=f5f3ff&currStreakLabel=c4b5fd&sideLabels=a78bfa&dates=8b949e&hide_border=false" alt="Sequência de contribuições" />
+
 </div>
 
-###
+<br />
 
-<br clear="both">
+## Atividade
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/a78bfa/abebuh21" alt="Gráfico de contribuições no GitHub" width="100%" />
+
+</div>
